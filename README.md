@@ -1,2 +1,2 @@
 # exercicios-python
-Exercicios em Python feitos por mim durante meus estudos de programação.
+Exercicios feitos por mim em meus estudos de programação.

@@ -1,0 +1,5 @@
+n1=int(input("digite um numero"))
+n2=int(n1*2)
+n3=int(n1*3)
+n4=int(n1**0.5)
+print('dobro é {} , triplo é {}, e sua raiz é {}'.format(n2,n3,n4))

@@ -1,7 +1,6 @@
 # Exercícios de Python
 
-Exercícios do curso de Python do Curso em Vídeo (Guanabara),
-resolvidos por mim durante os meus estudos de programação.
+Exercícios  de Python  resolvidos por mim durante os meus estudos de programação.
 
 Organizei por assunto para mostrar a evolução:
 
